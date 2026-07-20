@@ -551,21 +551,7 @@ export default function WeddingInvitation() {
                 </div>
               </motion.div>
 
-              <motion.div
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 2.2, duration: 1 }}
-                className="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-20 group"
-              >
-                <span className="text-[8px] md:text-[9px] uppercase tracking-widest text-stone-400 font-bold group-hover:text-theme-600 transition-colors">Begin</span>
-                <div className="w-px h-10 md:h-12 relative overflow-hidden bg-stone-200">
-                  <motion.div
-                    animate={{ y: [-40, 60] }}
-                    transition={{ duration: 1.5, repeat: Infinity, ease: "linear" }}
-                    className="w-full h-8 bg-theme-500"
-                  />
-                </div>
-              </motion.div>
+
 
             </section>
 
@@ -750,14 +736,7 @@ export default function WeddingInvitation() {
                       
                       <div className="w-full flex flex-col gap-6 items-center">
                         <div className="flex flex-col items-center gap-2">
-                          <h4 className="font-cinzel text-xl md:text-2xl text-theme-900 tracking-[0.2em] font-bold">RINGS</h4>
-                          <p className="font-cinzel text-lg md:text-xl text-theme-700">11:08 AM</p>
-                        </div>
-                        
-                        <div className="w-12 h-px bg-theme-200" />
-                        
-                        <div className="flex flex-col items-center gap-2">
-                          <h4 className="font-cinzel text-xl md:text-2xl text-theme-900 tracking-[0.2em] font-bold">REGISTRATION</h4>
+                          <h4 className="font-cinzel text-xl md:text-2xl text-theme-900 tracking-[0.2em] font-bold">MARRIED REGISTRATION</h4>
                           <p className="font-cinzel text-lg md:text-xl text-theme-700">11:22 AM</p>
                         </div>
 
@@ -929,7 +908,7 @@ export default function WeddingInvitation() {
                     <div className="h-px w-16 md:w-24 bg-gradient-to-l from-transparent to-theme-300" />
                   </div>
                   <p className="text-stone-300 text-sm md:text-base max-w-md mx-auto leading-relaxed mb-16 tracking-wide font-light">
-                    We would be absolutely thrilled to celebrate with you. Kindly respond by the end of March.
+                    We would be absolutely thrilled to celebrate with you. Kindly respond by July 31st, 2026.
                   </p>
 
                   {/* Premium RSVP Form */}
@@ -1085,23 +1064,10 @@ export default function WeddingInvitation() {
                 </p>
 
                 <div className="flex flex-col items-center gap-2 pt-8">
-                  <a
-                    href="https://wa.me/94707819074"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="group flex flex-col items-center"
-                  >
-                    <span className="text-[8px] md:text-[10px] uppercase tracking-[0.4em] text-stone-400 font-bold group-hover:text-theme-600 transition-colors">
-                      Design by
-                    </span>
-                    <span className="font-playball text-2xl md:text-3xl text-theme-800 group-hover:scale-110 transition-transform duration-500">
-                      invitemint
-                    </span>
-                    <span className="text-[9px] md:text-[11px] tracking-[0.2em] text-stone-400 font-medium mt-1">
-                      +94 70 781 9074
-                    </span>
-                    <div className="w-8 h-px bg-theme-300 group-hover:w-20 transition-all duration-500 mt-2" />
-                  </a>
+
+                  <p className="text-stone-500 text-xs mt-4 font-montserrat tracking-wider max-w-xs md:max-w-sm px-4">
+                    Want a beautiful wedding website like this? Create yours with <a target="_blank" rel="noreferrer" className="text-theme-800 hover:text-theme-600 underline font-semibold transition-colors" href="https://wa.me/94707819074">invitemint</a>
+                  </p>
                 </div>
               </footer>
             </div>
